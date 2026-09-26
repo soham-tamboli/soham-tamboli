@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Soham Tamboli 👋
 
-<!--
-**soham-tamboli/soham-tamboli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring UI/UX & Product Designer 🎨
 
-Here are some ideas to get you started:
+I'm focused on creating clean, intuitive, and meaningful digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work with **Figma** and explore **Mobile, Web, SaaS, Dashboard, and Product Design**.
+
+### 🛠 What I Work With
+
+- 🎨 UI/UX & Product Design
+- 📱 Mobile App Design
+- 💻 Web Design
+- 🧩 Design Systems
+- 🖥️ SaaS & Dashboard Design
+- 🤖 AI-Assisted Design
+- 🧠 UX & Product Thinking
+
+### 🔗 Find Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/soham-tamboli-uiux)
+- 🎨 [Behance](https://www.behance.net/soham_tamboli1)
+- 💬 [Reddit](https://www.reddit.com/user/soham_tamboli1/)
+
+---
+
+Designing, learning, and building better digital experiences.
