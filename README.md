@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.behance.net/soham_tamboli1">
-    <img src="./profile-card.svg" width="100%" alt="Soham Tamboli — UI/UX & Product Designer" />
+    <img src="./profile_card.svg" width="100%" alt="Soham Tamboli — UI/UX & Product Designer" />
   </a>
 </div>
 
