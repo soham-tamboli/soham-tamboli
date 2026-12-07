@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 120" width="810" height="120">
+  <defs>
+    <style>
+      .brand { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-size: 24px; letter-spacing: 1px; fill: #111111; }
+      .subbrand { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 10px; letter-spacing: 1.5px; fill: #222222; }
+      .nav { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 12px; fill: #111111; }
+    </style>
+  </defs>
+  <rect width="810" height="120" fill="#F2EE9D"/>
+  <text x="64" y="60" class="brand">SOHAM TAMBOLI</text>
+  <text x="64" y="78" class="subbrand">DESIGNING BETTER DIGITAL EXPERIENCES</text>
+  <text x="535" y="46" class="nav">UI/UX &amp; Product</text>
+  <text x="535" y="66" class="nav">Mobile &amp; Web</text>
+  <text x="535" y="86" class="nav">Design Systems</text>
+  <text x="665" y="46" class="nav">SaaS &amp; Dashboards</text>
+  <text x="665" y="66" class="nav">AI-Assisted Design</text>
+  <text x="665" y="86" class="nav">UX Thinking</text>
+</svg>
